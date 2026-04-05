@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Resume</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="resume">
+
+<div class="header">
+<h1>{{ data.name[0] }}</h1>
+<p>{{ data.email[0] }} | {{ data.phone[0] }}</p>
+{% if image %}
+<img src="/static/uploads/{{ image }}" class="photo">
+{% endif %}
+</div>
+
+<section>
+<h2>Summary</h2>
+<p>{{ data.summary[0] }}</p>
+</section>
+
+<section>
+<h2>Skills</h2>
+<p>{{ data.skills[0] }}</p>
+</section>
+
+<section>
+<h2>Education</h2>
+{% for item in data.get('edu', []) %}
+<p>{{ item }}</p>
+{% endfor %}
+</section>
+
+<section>
+<h2>Experience</h2>
+{% for item in data.get('exp', []) %}
+<p>{{ item }}</p>
+{% endfor %}
+</section>
+
+<section>
+<h2>Projects</h2>
+{% for item in data.get('proj', []) %}
+<p>{{ item }}</p>
+{% endfor %}
+</section>
+
+<section>
+<h2>Certifications</h2>
+{% for item in data.get('cert', []) %}
+<p>{{ item }}</p>
+{% endfor %}
+</section>
+
+<section>
+<h2>Languages</h2>
+<p>{{ data.languages[0] }}</p>
+</section>
+
+</div>
+
+<button onclick="window.print()">Download PDF</button>
+<button onclick="toggleTheme()">Toggle Theme</button>
+
+<script src="/static/script.js"></script>
+</body>
+</html>

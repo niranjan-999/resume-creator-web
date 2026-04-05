@@ -1,0 +1,45 @@
+body {
+    font-family: 'Segoe UI';
+    background: #f4f4f4;
+}
+
+.container {
+    width: 60%;
+    margin: auto;
+}
+
+.resume {
+    width: 210mm;
+    min-height: 297mm;
+    margin: auto;
+    background: white;
+    padding: 20mm;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.header {
+    position: relative;
+}
+
+.photo {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 120px;
+    height: 140px;
+    border-radius: 10px;
+}
+
+h2 {
+    border-bottom: 2px solid #333;
+}
+
+.dark-mode {
+    background: #111;
+    color: white;
+}
+
+@media print {
+    button { display: none; }
+    body { background: white; }
+}
